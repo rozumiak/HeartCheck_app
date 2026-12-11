@@ -2,6 +2,7 @@ from pygame import *
 import pygame
 import random
 
+print("Hello")
 
 clock = time.Clock()
 win_width = 700
